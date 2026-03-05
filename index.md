@@ -41,7 +41,7 @@ For speaker similarity:
 * Similarity: cosine similarity between the converted and reference utterances, calculated with a resemblyzer in the Amphion toolkit
 
 
-### Table 1: Average performance across four speaker pairs. SER indicates Syllable Error Rate (%). Lower SER is better; higher values.
+### Table 1: Average performance across four speaker pairs. SER indicates Syllable Error Rate (%). Lower SER is better; higher values are better for other metrics.
 
 ![table_1](figures/personalized_ELVC_table_1.png)
 
